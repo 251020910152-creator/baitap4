@@ -1,0 +1,17 @@
+/* Second Media Query: Desktop / Large Viewports */
+@media screen and (min-width: 900px) {
+  .container {
+    max-width: 1200px;
+  }
+
+  /* Expand layout to 3 or 4 columns */
+  .card {
+    flex: 1 1 22%; /* Four cards per row */
+  }
+
+  div.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
