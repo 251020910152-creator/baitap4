@@ -1,0 +1,91 @@
+/* ===================================================
+   BASE / MOBILE-FIRST STYLES (Default View)
+   =================================================== */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  padding: 10px;
+}
+
+/* Div styling for mobile: stacked single column */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  width: 100%;
+  background-color: #f4f4f4;
+  padding: 15px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===================================================
+   1ST MEDIA QUERY: Small Devices / Landscape Phones (min-width: 480px)
+   =================================================== */
+@media screen and (min-width: 480px) {
+  body {
+    background-color: #f0f8ff;
+  }
+  
+  .container {
+    padding: 20px;
+  }
+}
+
+/* ===================================================
+   2ND MEDIA QUERY: Tablets / Medium Screens (min-width: 768px)
+   Adjusts layout for div containers into 2 columns
+   =================================================== */
+@media screen and (min-width: 768px) {
+  .card-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  /* Div styling adjustment for 2-column layout */
+  .card {
+    width: 48%;
+  }
+}
+
+/* ===================================================
+   3RD MEDIA QUERY: Laptops / Desktop Screens (min-width: 1024px)
+   =================================================== */
+@media screen and (min-width: 1024px) {
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: space-around;
+  }
+}
+
+/* ===================================================
+   4TH MEDIA QUERY: Large Desktop Screens (min-width: 1280px)
+   Adjusts layout for div containers into 3/4 columns
+   =================================================== */
+@media screen and (min-width: 1280px) {
+  /* Div styling adjustment for 4-column layout */
+  .card {
+    width: 22%;
+  }
+
+  body {
+    font-size: 18px;
+  }
+}
